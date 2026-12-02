@@ -4,3 +4,7 @@ fastapi
 uvicorn
 requests
 pytest
+beautifulsoup4
+numpy
+pandas
+scipy
