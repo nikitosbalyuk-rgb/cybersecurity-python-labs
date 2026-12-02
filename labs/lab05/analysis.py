@@ -129,7 +129,6 @@ def clean_records(
 
 
 def build_group_summary(clean_df: pd.DataFrame, threshold: float) -> pd.DataFrame:
-    """Формує групове зведення за стовпцем group."""
     rows_out: list[dict[str, Any]] = []
     for group_name, grp in clean_df.groupby("group", sort=True):
         total_rows = len(grp)

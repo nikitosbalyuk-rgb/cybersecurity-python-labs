@@ -2,7 +2,6 @@ from bs4 import BeautifulSoup
 
 
 def parse_page(html: str, source_file: str) -> list[dict[str, object]]:
-    """Розбирає HTML-сторінку та повертає список первинних записів."""
     soup = BeautifulSoup(html, "html.parser")
     container = soup.select_one("main#measurements")
     if container is None:
